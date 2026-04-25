@@ -1,0 +1,23 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Local output and inbox (user data, not code)
+inbox/
+output/
+
+# Credentials and local config (broad guard against committing secrets)
+*.json
